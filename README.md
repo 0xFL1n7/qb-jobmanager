@@ -18,3 +18,4 @@ A modern, secure, and fully configurable **job management tablet for QBCore Five
 * 🚨 **Automatic Access Checks** — The tablet closes automatically if a player's job permissions change.
 
 Perfect for **Police, EMS, or any custom job** that needs a professional in-game management system.
+<img width="1340" height="860" alt="image" src="https://github.com/user-attachments/assets/d0dea8da-60d2-436f-822e-47a05724545a" />
